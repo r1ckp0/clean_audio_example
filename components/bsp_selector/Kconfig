@@ -213,6 +213,10 @@ menu "BSP Selector"
             depends on IDF_TARGET_ESP32S3
             bool "WAVESHARE_ESP32_S3_AUDIO"
 
+        config BSP_SELECT_WAVESHARE_ESP32_P4_NANO
+            depends on IDF_TARGET_ESP32P4
+            bool "WAVESHARE_ESP32_P4_NANO"
+
    endchoice
 
 endmenu
