@@ -1,0 +1,609 @@
+dependencies:
+  espressif/bsp_selector:
+    component_hash: 27534e284fb5ee4d5645c196001914659e52b7c525e860554bedc3805b594a44
+    dependencies:
+    - matches:
+      - if: $CONFIG{ESP_BOX_3} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} == 1
+      name: espressif/esp-box-3
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP_BOX_3} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} != 1
+      name: espressif/esp-box-3_noglib
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP32_C3_LCDKIT} == 1
+      name: espressif/esp32_c3_lcdkit
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP32_LYRAT} == 1
+      name: espressif/esp32_lyrat
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP32_P4_EYE} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} == 1
+      name: espressif/esp32_p4_eye
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP32_P4_EYE} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} != 1
+      name: espressif/esp32_p4_eye_noglib
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP32_P4_FUNCTION_EV_BOARD} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} == 1
+      name: espressif/esp32_p4_function_ev_board
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP32_P4_FUNCTION_EV_BOARD} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} != 1
+      name: espressif/esp32_p4_function_ev_board_noglib
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP32_S3_EYE} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} == 1
+      name: espressif/esp32_s3_eye
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP32_S3_EYE} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} != 1
+      name: espressif/esp32_s3_eye_noglib
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP32_S3_KORVO_1} == 1
+      name: espressif/esp32_s3_korvo_1
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP32_S3_KORVO_2} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} == 1
+      name: espressif/esp32_s3_korvo_2
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP32_S3_KORVO_2} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} != 1
+      name: espressif/esp32_s3_korvo_2_noglib
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP32_S3_LCD_EV_BOARD} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} == 1
+      name: espressif/esp32_s3_lcd_ev_board
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP32_S3_LCD_EV_BOARD} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} != 1
+      name: espressif/esp32_s3_lcd_ev_board_noglib
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP32_S3_USB_OTG} == 1
+      name: espressif/esp32_s3_usb_otg
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP_BSP_DEVKIT} == 1
+      name: espressif/esp_bsp_devkit
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP_BSP_GENERIC} == 1
+      name: espressif/esp_bsp_generic
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP_VOCAT} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} == 1
+      name: espressif/esp_vocat
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP_VOCAT} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} != 1
+      name: espressif/esp_vocat_noglib
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP_WROVER_KIT} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} == 1
+      name: espressif/esp_wrover_kit
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{ESP_WROVER_KIT} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} != 1
+      name: espressif/esp_wrover_kit_noglib
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - name: idf
+      require: private
+      version: '>=5.3'
+    - matches:
+      - if: $CONFIG{M5_ATOM_S3} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} == 1
+      name: espressif/m5_atom_s3
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{M5_ATOM_S3} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} != 1
+      name: espressif/m5_atom_s3_noglib
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{M5DIAL} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} == 1
+      name: espressif/m5dial
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{M5DIAL} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} != 1
+      name: espressif/m5dial_noglib
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{M5STACK_CORE} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} == 1
+      name: espressif/m5stack_core
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{M5STACK_CORE_2} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} == 1
+      name: espressif/m5stack_core_2
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{M5STACK_CORE_2} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} != 1
+      name: espressif/m5stack_core_2_noglib
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{M5STACK_CORE} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} != 1
+      name: espressif/m5stack_core_noglib
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{M5STACK_CORE_S3} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} == 1
+      name: espressif/m5stack_core_s3
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{M5STACK_CORE_S3} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} != 1
+      name: espressif/m5stack_core_s3_noglib
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{M5STACK_TAB5} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} == 1
+      name: espressif/m5stack_tab5
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - matches:
+      - if: $CONFIG{M5STACK_TAB5} == 1 && $CONFIG{BSP_SELECT_GLIB_SEL} != 1
+      name: espressif/m5stack_tab5_noglib
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.0.1
+  espressif/button:
+    component_hash: d0afa32f0e50d60bc0c6fc23f7eea98adc6b02cfe70b590bc52c23c506745287
+    dependencies:
+    - name: espressif/cmake_utilities
+      registry_url: https://components.espressif.com
+      require: private
+      version: '*'
+    - name: idf
+      require: private
+      version: '>=4.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 4.1.6
+  espressif/cmake_utilities:
+    component_hash: 351350613ceafba240b761b4ea991e0f231ac7a9f59a9ee901f751bddc0bb18f
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=4.1'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 0.5.3
+  espressif/esp32_s3_korvo_2:
+    component_hash: e3d512695b638e687680b6fb1678991921694e44e3cc2f77ec5843409f9db5fc
+    dependencies:
+    - name: espressif/button
+      registry_url: https://components.espressif.com
+      require: public
+      version: ^4
+    - name: espressif/esp_codec_dev
+      registry_url: https://components.espressif.com
+      require: public
+      version: ~1.5
+    - name: espressif/esp_video
+      registry_url: https://components.espressif.com
+      require: public
+      version: ~2.0
+    - name: espressif/esp_io_expander_tca9554
+      registry_url: https://components.espressif.com
+      require: public
+      version: '*'
+    - name: espressif/esp_lcd_ili9341
+      registry_url: https://components.espressif.com
+      require: private
+      version: '*'
+    - name: espressif/esp_lcd_touch_gt911
+      registry_url: https://components.espressif.com
+      require: private
+      version: '*'
+    - name: espressif/esp_lcd_touch_tt21100
+      registry_url: https://components.espressif.com
+      require: private
+      version: '*'
+    - name: espressif/esp_lvgl_port
+      registry_url: https://components.espressif.com
+      require: public
+      version: ^2
+    - name: idf
+      require: private
+      version: '>=5.4'
+    - name: espressif/led_indicator
+      registry_url: https://components.espressif.com
+      require: public
+      version: ^2
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    targets:
+    - esp32s3
+    version: 5.0.0
+  espressif/esp_cam_sensor:
+    component_hash: 902c305b77f7c42b60fff5a084e397694f8a3fd6e6b72299996a7c856666e983
+    dependencies:
+    - name: espressif/cmake_utilities
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.*
+    - name: espressif/esp_sccb_intf
+      registry_url: https://components.espressif.com
+      require: private
+      version: '>=0.0.5'
+    - name: idf
+      require: private
+      version: '>=5.3'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32p4
+    - esp32s3
+    - esp32c3
+    - esp32c5
+    - esp32c6
+    - esp32c61
+    version: 2.0.1
+  espressif/esp_codec_dev:
+    component_hash: 9293329ccb361f67c6e847ab8f693b2d9158b2e438eff583c28558c29cdf3dca
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=4.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.5.9
+  espressif/esp_io_expander:
+    component_hash: 7b7f91270172e46ca4597e3874f48d8412e280e8c295559f5922ec38656e3e5f
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=4.4.2'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.2.1
+  espressif/esp_io_expander_tca9554:
+    component_hash: ee94a439ade1c17129a491efe572c600899306a2ffadbde491852d95333e28b4
+    dependencies:
+    - name: espressif/esp_io_expander
+      registry_url: https://components.espressif.com
+      require: public
+      version: ^1.2.0
+    - name: idf
+      require: private
+      version: '>=5.2'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 2.0.3
+  espressif/esp_io_expander_tca95xx_16bit:
+    component_hash: a9608ba5753ae2a72e79fccd376fc4283343c0306d23505fbf8a46fafdbde2a2
+    dependencies:
+    - name: espressif/esp_io_expander
+      registry_url: https://components.espressif.com
+      require: public
+      version: ^1.2.0
+    - name: idf
+      require: private
+      version: '>=5.2'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 2.0.2
+  espressif/esp_lcd_ili9341:
+    component_hash: 0baab584e0e490511d6bdbae6aa045130424d732ecdaad6cd1d3bd3c0abe2c30
+    dependencies:
+    - name: espressif/cmake_utilities
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.*
+    - name: idf
+      require: private
+      version: '>=4.4'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 2.0.2
+  espressif/esp_lcd_touch:
+    component_hash: 3f85a7d95af876f1a6ecca8eb90a81614890d0f03a038390804e5a77e2caf862
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=4.4.2'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 1.2.1
+  espressif/esp_lcd_touch_gt911:
+    component_hash: 6029febef66eefd0910d527d7f30292779ccbf22a8dedd2bd69466acf0068a7b
+    dependencies:
+    - name: espressif/esp_lcd_touch
+      registry_url: https://components.espressif.com
+      require: public
+      version: ^1.2.0
+    - name: idf
+      require: private
+      version: '>=5.2'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.2.0~2
+  espressif/esp_lcd_touch_tt21100:
+    component_hash: 2177cdba2d86d555bd8fa76c842a65d60d0e7df0f68f301e5ef296e5c0863d35
+    dependencies:
+    - name: espressif/esp_lcd_touch
+      registry_url: https://components.espressif.com
+      require: public
+      version: ^1.2.0
+    - name: idf
+      require: private
+      version: '>=5.2'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.2.0~1
+  espressif/esp_lvgl_port:
+    component_hash: cca194347416db5f7fbe53e3bf788266061032c6b094d0186e9c988d6e8ff218
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.2'
+    - name: lvgl/lvgl
+      registry_url: https://components.espressif.com
+      require: public
+      version: '>=8,<10'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 2.8.0
+  espressif/esp_sccb_intf:
+    component_hash: c071b189e49f40940722aea01a5489f873385cc39cd5b14012341135b85d1a9d
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.3'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 0.0.8
+  espressif/esp_video:
+    component_hash: ba8f4aa63ad9bda3cc18a3afe1b9ba5b39c7359a6ad79392a94e42ba8cf9e5f8
+    dependencies:
+    - name: espressif/cmake_utilities
+      registry_url: https://components.espressif.com
+      require: private
+      version: 0.*
+    - name: espressif/esp_cam_sensor
+      registry_url: https://components.espressif.com
+      require: private
+      version: 2.0.*
+    - name: espressif/esp_h264
+      registry_url: https://components.espressif.com
+      require: private
+      rules:
+      - if: target in [esp32p4]
+      version: 1.0.4
+    - name: espressif/esp_ipa
+      registry_url: https://components.espressif.com
+      require: private
+      rules:
+      - if: target in [esp32p4]
+      version: 1.3.*
+    - name: idf
+      require: private
+      version: '>=5.4'
+    - name: espressif/usb_host_uvc
+      registry_url: https://components.espressif.com
+      require: private
+      rules:
+      - if: target in [esp32p4, esp32s3]
+      version: 2.4.*
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    targets:
+    - esp32p4
+    - esp32s3
+    - esp32c3
+    - esp32c5
+    - esp32c6
+    - esp32c61
+    version: 2.0.1
+  espressif/led_indicator:
+    component_hash: 0694f655b0f0b7694592cfbb5a44ba33840847c5ca44eb639eec8570a4094cd4
+    dependencies:
+    - name: espressif/cmake_utilities
+      registry_url: https://components.espressif.com
+      require: private
+      version: '*'
+    - name: idf
+      require: private
+      version: '>=5.0'
+    - name: espressif/led_strip
+      registry_url: https://components.espressif.com
+      require: public
+      version: 3.*
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 2.1.2
+  espressif/led_strip:
+    component_hash: 28621486f77229aaf81c71f5e15d6fbf36c2949cf11094e07090593e659e7639
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 3.0.3
+  espressif/usb:
+    component_hash: 4f00ced5663505a368bafcb9bb6b2e4a5033cc5625b8f510755a75baadf4ff1d
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.4'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32s2
+    - esp32s3
+    - esp32s31
+    - esp32p4
+    - esp32h4
+    - linux
+    version: 1.4.0
+  espressif/usb_host_uvc:
+    component_hash: f20c4e4dea50536e2e29daaf589b5f5984402284c155867daef27d6b64869f78
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    - name: espressif/usb
+      registry_url: https://components.espressif.com
+      require: public
+      rules:
+      - if: idf_version >=6.0
+      - if: target not in ["linux"]
+      version: ^1.0.0
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    targets:
+    - esp32s2
+    - esp32s3
+    - esp32p4
+    - esp32h4
+    - linux
+    version: 2.4.2
+  idf:
+    source:
+      type: idf
+    version: 6.0.1
+  lvgl/lvgl:
+    component_hash: 17e68bfd21f0edf4c3ee838e2273da840bf3930e5dbc3bfa6c1190c3aed41f9f
+    dependencies: []
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 9.4.0
+  waveshare_esp32_s3_audio:
+    component_hash: c4a93212d49efe24ca824a60e1ac0aa6982e37328e41e41a210d646d37dfb3a1
+    dependencies:
+    - name: idf
+      version: '>=5.4'
+    - name: espressif/esp_codec_dev
+      public: true
+      version: '*'
+    - name: espressif/esp_io_expander
+      version: '*'
+    - name: espressif/esp_io_expander_tca95xx_16bit
+      version: '*'
+    - name: espressif/esp_lvgl_port
+      public: true
+      version: ^2
+    - name: espressif/esp_lcd_ili9341
+      public: false
+      version: '*'
+    - name: espressif/esp_lcd_touch_gt911
+      public: false
+      version: '*'
+    - name: espressif/esp_lcd_touch_tt21100
+      public: false
+      version: '*'
+    - name: espressif/esp_video
+      public: true
+      version: ^2.0
+    - name: espressif/button
+      public: true
+      version: ^4
+    - name: espressif/led_indicator
+      public: true
+      version: ^2
+    - name: espressif/led_strip
+      public: true
+      version: '*'
+    source:
+      git: https://github.com/r1ckp0/Waveshare-ESP32-components.git
+      path: bsp/waveshare_esp32_s3_audio
+      type: git
+    targets:
+    - esp32s3
+    version: aabddd26b6786e178e2be698f91de400a0bbff10
+direct_dependencies:
+- espressif/bsp_selector
+- espressif/esp32_s3_korvo_2
+- idf
+- waveshare_esp32_s3_audio
+manifest_hash: b1e17c457247c03fde6c9062cf1e2a88d99c8c409e7a0bb65636f29e6ca491c4
+target: esp32s3
+version: 3.0.0
